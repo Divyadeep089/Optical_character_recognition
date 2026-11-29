@@ -1,0 +1,28 @@
+# Core Deep Learning & OCR
+# Note: For NVIDIA GPU acceleration on Windows, install PyTorch with CUDA first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+torch>=2.9.0
+torchvision>=0.24.0
+python-doctr>=1.2.0
+
+# Image Processing & Visualization
+opencv-python>=4.10.0
+numpy>=2.0.0
+matplotlib>=3.9.0
+pillow>=11.0.0
+
+# Document & PDF Processing / Generation
+pypdfium2>=4.30.0
+reportlab>=4.2.0
+
+# Web Application
+streamlit>=1.40.0
+
+# Dataset Collection & Utilities
+huggingface-hub>=0.25.0
+pyarrow>=18.0.0
+requests>=2.32.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=8.0.0

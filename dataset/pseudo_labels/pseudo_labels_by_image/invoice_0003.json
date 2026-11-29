@@ -1,0 +1,1654 @@
+{
+  "image": "invoice_0003.jpg",
+  "image_width": 2481,
+  "image_height": 3508,
+  "source_dataset": "katanaml-org/invoices-donut-data-v1",
+  "ocr_engine": "docTR",
+  "doctr_version": "1.2.0",
+  "det_arch": "db_resnet50",
+  "reco_arch": "crnn_vgg16_bn",
+  "pretrained": true,
+  "is_preliminary_pseudo_label": true,
+  "annotation_status": "pseudo_label",
+  "word_count": 78,
+  "words": [
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 1,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Invoice",
+      "bbox_pixel": [
+        199,
+        110,
+        405,
+        161
+      ],
+      "bbox_normalized": [
+        0.0802,
+        0.0312,
+        0.1631,
+        0.0459
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 1,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "no:",
+      "bbox_pixel": [
+        422,
+        123,
+        511,
+        158
+      ],
+      "bbox_normalized": [
+        0.17,
+        0.0352,
+        0.2059,
+        0.0449
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 1,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "62517865",
+      "bbox_pixel": [
+        528,
+        110,
+        805,
+        158
+      ],
+      "bbox_normalized": [
+        0.2128,
+        0.0312,
+        0.3246,
+        0.0449
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 2,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Date",
+      "bbox_pixel": [
+        202,
+        216,
+        312,
+        257
+      ],
+      "bbox_normalized": [
+        0.0816,
+        0.0615,
+        0.1258,
+        0.0732
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 2,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "of",
+      "bbox_pixel": [
+        319,
+        209,
+        377,
+        260
+      ],
+      "bbox_normalized": [
+        0.1286,
+        0.0596,
+        0.152,
+        0.0742
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 2,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "issue:",
+      "bbox_pixel": [
+        381,
+        209,
+        518,
+        260
+      ],
+      "bbox_normalized": [
+        0.1534,
+        0.0596,
+        0.2086,
+        0.0742
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 3,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "06/02/2015",
+      "bbox_pixel": [
+        1206,
+        216,
+        1467,
+        257
+      ],
+      "bbox_normalized": [
+        0.4862,
+        0.0615,
+        0.5911,
+        0.0732
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 4,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Seller:",
+      "bbox_pixel": [
+        199,
+        665,
+        384,
+        716
+      ],
+      "bbox_normalized": [
+        0.0802,
+        0.1895,
+        0.1548,
+        0.2041
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 5,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Client:",
+      "bbox_pixel": [
+        1237,
+        665,
+        1425,
+        716
+      ],
+      "bbox_normalized": [
+        0.4986,
+        0.1895,
+        0.5746,
+        0.2041
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 6,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Trujillo-Hunt",
+      "bbox_pixel": [
+        209,
+        761,
+        473,
+        812
+      ],
+      "bbox_normalized": [
+        0.0844,
+        0.2168,
+        0.1907,
+        0.2314
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 7,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Lee",
+      "bbox_pixel": [
+        1247,
+        761,
+        1330,
+        805
+      ],
+      "bbox_normalized": [
+        0.5028,
+        0.2168,
+        0.5359,
+        0.2295
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 7,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "and",
+      "bbox_pixel": [
+        1336,
+        761,
+        1419,
+        802
+      ],
+      "bbox_normalized": [
+        0.5387,
+        0.2168,
+        0.5718,
+        0.2285
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 7,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "Sons",
+      "bbox_pixel": [
+        1429,
+        761,
+        1535,
+        802
+      ],
+      "bbox_normalized": [
+        0.5759,
+        0.2168,
+        0.6187,
+        0.2285
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "430",
+      "bbox_pixel": [
+        206,
+        808,
+        298,
+        863
+      ],
+      "bbox_normalized": [
+        0.083,
+        0.2305,
+        0.1203,
+        0.2461
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Mark",
+      "bbox_pixel": [
+        305,
+        815,
+        411,
+        856
+      ],
+      "bbox_normalized": [
+        0.123,
+        0.2324,
+        0.1658,
+        0.2441
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "Ferry",
+      "bbox_pixel": [
+        418,
+        812,
+        535,
+        867
+      ],
+      "bbox_normalized": [
+        0.1686,
+        0.2314,
+        0.2156,
+        0.2471
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "Suite",
+      "bbox_pixel": [
+        542,
+        815,
+        651,
+        856
+      ],
+      "bbox_normalized": [
+        0.2183,
+        0.2324,
+        0.2625,
+        0.2441
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 5,
+      "text": "495",
+      "bbox_pixel": [
+        658,
+        815,
+        744,
+        856
+      ],
+      "bbox_normalized": [
+        0.2653,
+        0.2324,
+        0.2998,
+        0.2441
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 9,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "8552",
+      "bbox_pixel": [
+        1251,
+        815,
+        1360,
+        856
+      ],
+      "bbox_normalized": [
+        0.5041,
+        0.2324,
+        0.5483,
+        0.2441
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 9,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Karen",
+      "bbox_pixel": [
+        1371,
+        815,
+        1494,
+        856
+      ],
+      "bbox_normalized": [
+        0.5525,
+        0.2324,
+        0.6022,
+        0.2441
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 9,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "Islands",
+      "bbox_pixel": [
+        1504,
+        815,
+        1655,
+        856
+      ],
+      "bbox_normalized": [
+        0.6063,
+        0.2324,
+        0.6671,
+        0.2441
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 10,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Maxside,",
+      "bbox_pixel": [
+        213,
+        870,
+        394,
+        911
+      ],
+      "bbox_normalized": [
+        0.0858,
+        0.248,
+        0.1589,
+        0.2598
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 10,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "DC",
+      "bbox_pixel": [
+        408,
+        867,
+        477,
+        911
+      ],
+      "bbox_normalized": [
+        0.1645,
+        0.2471,
+        0.1921,
+        0.2598
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 10,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "65686",
+      "bbox_pixel": [
+        483,
+        870,
+        620,
+        908
+      ],
+      "bbox_normalized": [
+        0.1948,
+        0.248,
+        0.2501,
+        0.2588
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 11,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "East",
+      "bbox_pixel": [
+        1251,
+        867,
+        1350,
+        915
+      ],
+      "bbox_normalized": [
+        0.5041,
+        0.2471,
+        0.5442,
+        0.2607
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 11,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Roger,",
+      "bbox_pixel": [
+        1354,
+        867,
+        1494,
+        918
+      ],
+      "bbox_normalized": [
+        0.5456,
+        0.2471,
+        0.6022,
+        0.2617
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 11,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "ID",
+      "bbox_pixel": [
+        1501,
+        867,
+        1556,
+        915
+      ],
+      "bbox_normalized": [
+        0.6049,
+        0.2471,
+        0.627,
+        0.2607
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 11,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "40416",
+      "bbox_pixel": [
+        1559,
+        870,
+        1696,
+        911
+      ],
+      "bbox_normalized": [
+        0.6284,
+        0.248,
+        0.6836,
+        0.2598
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 12,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Tax",
+      "bbox_pixel": [
+        206,
+        976,
+        295,
+        1017
+      ],
+      "bbox_normalized": [
+        0.083,
+        0.2783,
+        0.1189,
+        0.29
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 12,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Id:",
+      "bbox_pixel": [
+        295,
+        973,
+        360,
+        1021
+      ],
+      "bbox_normalized": [
+        0.1189,
+        0.2773,
+        0.1451,
+        0.291
+      ],
+      "confidence": 0.6318
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 12,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "992-71-8540",
+      "bbox_pixel": [
+        367,
+        976,
+        634,
+        1014
+      ],
+      "bbox_normalized": [
+        0.1479,
+        0.2783,
+        0.2556,
+        0.2891
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 13,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Tax",
+      "bbox_pixel": [
+        1244,
+        976,
+        1333,
+        1017
+      ],
+      "bbox_normalized": [
+        0.5014,
+        0.2783,
+        0.5373,
+        0.29
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 13,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Id:",
+      "bbox_pixel": [
+        1336,
+        973,
+        1398,
+        1021
+      ],
+      "bbox_normalized": [
+        0.5387,
+        0.2773,
+        0.5635,
+        0.291
+      ],
+      "confidence": 0.7167
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 13,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "929-86-0601",
+      "bbox_pixel": [
+        1405,
+        976,
+        1672,
+        1014
+      ],
+      "bbox_normalized": [
+        0.5663,
+        0.2783,
+        0.674,
+        0.2891
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 14,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "IBAN:",
+      "bbox_pixel": [
+        213,
+        1028,
+        329,
+        1069
+      ],
+      "bbox_normalized": [
+        0.0858,
+        0.293,
+        0.1327,
+        0.3047
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 14,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GB73HCPH34959888432899",
+      "bbox_pixel": [
+        340,
+        1031,
+        942,
+        1069
+      ],
+      "bbox_normalized": [
+        0.1368,
+        0.2939,
+        0.3799,
+        0.3047
+      ],
+      "confidence": 0.4645
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 15,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "ITEMS",
+      "bbox_pixel": [
+        202,
+        1144,
+        370,
+        1185
+      ],
+      "bbox_normalized": [
+        0.0816,
+        0.3262,
+        0.1493,
+        0.3379
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 16,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "No.",
+      "bbox_pixel": [
+        233,
+        1268,
+        309,
+        1309
+      ],
+      "bbox_normalized": [
+        0.094,
+        0.3613,
+        0.1244,
+        0.373
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 16,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Description",
+      "bbox_pixel": [
+        360,
+        1271,
+        576,
+        1309
+      ],
+      "bbox_normalized": [
+        0.1451,
+        0.3623,
+        0.2321,
+        0.373
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 17,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Qty",
+      "bbox_pixel": [
+        1011,
+        1264,
+        1097,
+        1319
+      ],
+      "bbox_normalized": [
+        0.4075,
+        0.3604,
+        0.442,
+        0.376
+      ],
+      "confidence": 0.9894
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 17,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "UM",
+      "bbox_pixel": [
+        1162,
+        1268,
+        1234,
+        1309
+      ],
+      "bbox_normalized": [
+        0.4682,
+        0.3613,
+        0.4972,
+        0.373
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Net",
+      "bbox_pixel": [
+        1347,
+        1268,
+        1425,
+        1309
+      ],
+      "bbox_normalized": [
+        0.5428,
+        0.3613,
+        0.5746,
+        0.373
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "price",
+      "bbox_pixel": [
+        1429,
+        1268,
+        1528,
+        1316
+      ],
+      "bbox_normalized": [
+        0.5759,
+        0.3613,
+        0.616,
+        0.375
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "Net",
+      "bbox_pixel": [
+        1587,
+        1271,
+        1662,
+        1302
+      ],
+      "bbox_normalized": [
+        0.6395,
+        0.3623,
+        0.6698,
+        0.3711
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "worth",
+      "bbox_pixel": [
+        1662,
+        1268,
+        1782,
+        1305
+      ],
+      "bbox_normalized": [
+        0.6698,
+        0.3613,
+        0.7182,
+        0.3721
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 5,
+      "text": "VAT",
+      "bbox_pixel": [
+        1840,
+        1268,
+        1929,
+        1309
+      ],
+      "bbox_normalized": [
+        0.7416,
+        0.3613,
+        0.7775,
+        0.373
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 6,
+      "text": "[%]",
+      "bbox_pixel": [
+        1922,
+        1261,
+        2004,
+        1316
+      ],
+      "bbox_normalized": [
+        0.7748,
+        0.3594,
+        0.8079,
+        0.375
+      ],
+      "confidence": 0.9982
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 19,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Gross",
+      "bbox_pixel": [
+        2138,
+        1268,
+        2255,
+        1309
+      ],
+      "bbox_normalized": [
+        0.8618,
+        0.3613,
+        0.9087,
+        0.373
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 19,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "worth",
+      "bbox_pixel": [
+        2135,
+        1309,
+        2255,
+        1346
+      ],
+      "bbox_normalized": [
+        0.8604,
+        0.373,
+        0.9087,
+        0.3838
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "1.",
+      "bbox_pixel": [
+        250,
+        1398,
+        288,
+        1439
+      ],
+      "bbox_normalized": [
+        0.1009,
+        0.3984,
+        0.1161,
+        0.4102
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Care",
+      "bbox_pixel": [
+        353,
+        1398,
+        442,
+        1439
+      ],
+      "bbox_normalized": [
+        0.1424,
+        0.3984,
+        0.1783,
+        0.4102
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "&",
+      "bbox_pixel": [
+        439,
+        1391,
+        483,
+        1442
+      ],
+      "bbox_normalized": [
+        0.1769,
+        0.3965,
+        0.1948,
+        0.4111
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "Repair",
+      "bbox_pixel": [
+        480,
+        1394,
+        603,
+        1446
+      ],
+      "bbox_normalized": [
+        0.1935,
+        0.3975,
+        0.2432,
+        0.4121
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 5,
+      "text": "of",
+      "bbox_pixel": [
+        600,
+        1398,
+        641,
+        1435
+      ],
+      "bbox_normalized": [
+        0.2418,
+        0.3984,
+        0.2584,
+        0.4092
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 6,
+      "text": "Furniture",
+      "bbox_pixel": [
+        641,
+        1398,
+        802,
+        1435
+      ],
+      "bbox_normalized": [
+        0.2584,
+        0.3984,
+        0.3233,
+        0.4092
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 21,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "2,00",
+      "bbox_pixel": [
+        1008,
+        1398,
+        1090,
+        1439
+      ],
+      "bbox_normalized": [
+        0.4061,
+        0.3984,
+        0.4392,
+        0.4102
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 21,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "each",
+      "bbox_pixel": [
+        1151,
+        1398,
+        1244,
+        1439
+      ],
+      "bbox_normalized": [
+        0.4641,
+        0.3984,
+        0.5014,
+        0.4102
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 22,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "4,25",
+      "bbox_pixel": [
+        1443,
+        1398,
+        1528,
+        1442
+      ],
+      "bbox_normalized": [
+        0.5815,
+        0.3984,
+        0.616,
+        0.4111
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 23,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "8,50",
+      "bbox_pixel": [
+        1700,
+        1398,
+        1782,
+        1439
+      ],
+      "bbox_normalized": [
+        0.685,
+        0.3984,
+        0.7182,
+        0.4102
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 24,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "10%",
+      "bbox_pixel": [
+        1915,
+        1398,
+        2001,
+        1439
+      ],
+      "bbox_normalized": [
+        0.772,
+        0.3984,
+        0.8065,
+        0.4102
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 25,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "9,35",
+      "bbox_pixel": [
+        2169,
+        1398,
+        2255,
+        1439
+      ],
+      "bbox_normalized": [
+        0.8742,
+        0.3984,
+        0.9087,
+        0.4102
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 26,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "SUMMARY",
+      "bbox_pixel": [
+        199,
+        1538,
+        497,
+        1586
+      ],
+      "bbox_normalized": [
+        0.0802,
+        0.4385,
+        0.2004,
+        0.4521
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 27,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Total",
+      "bbox_pixel": [
+        747,
+        1840,
+        853,
+        1881
+      ],
+      "bbox_normalized": [
+        0.3012,
+        0.5244,
+        0.344,
+        0.5361
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 28,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "VAT",
+      "bbox_pixel": [
+        956,
+        1662,
+        1049,
+        1703
+      ],
+      "bbox_normalized": [
+        0.3854,
+        0.4736,
+        0.4227,
+        0.4854
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 28,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "[%]",
+      "bbox_pixel": [
+        1045,
+        1662,
+        1117,
+        1706
+      ],
+      "bbox_normalized": [
+        0.4213,
+        0.4736,
+        0.4503,
+        0.4863
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 29,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Net",
+      "bbox_pixel": [
+        1391,
+        1662,
+        1467,
+        1703
+      ],
+      "bbox_normalized": [
+        0.5608,
+        0.4736,
+        0.5911,
+        0.4854
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 29,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "worth",
+      "bbox_pixel": [
+        1467,
+        1662,
+        1587,
+        1703
+      ],
+      "bbox_normalized": [
+        0.5911,
+        0.4736,
+        0.6395,
+        0.4854
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 30,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "VAT",
+      "bbox_pixel": [
+        1778,
+        1662,
+        1867,
+        1703
+      ],
+      "bbox_normalized": [
+        0.7168,
+        0.4736,
+        0.7527,
+        0.4854
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 31,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Gross",
+      "bbox_pixel": [
+        2025,
+        1665,
+        2141,
+        1703
+      ],
+      "bbox_normalized": [
+        0.8162,
+        0.4746,
+        0.8632,
+        0.4854
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 31,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "worth",
+      "bbox_pixel": [
+        2141,
+        1662,
+        2261,
+        1703
+      ],
+      "bbox_normalized": [
+        0.8632,
+        0.4736,
+        0.9115,
+        0.4854
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 32,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "10%",
+      "bbox_pixel": [
+        997,
+        1751,
+        1083,
+        1792
+      ],
+      "bbox_normalized": [
+        0.402,
+        0.499,
+        0.4365,
+        0.5107
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 33,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "8,50",
+      "bbox_pixel": [
+        1504,
+        1754,
+        1587,
+        1795
+      ],
+      "bbox_normalized": [
+        0.6063,
+        0.5,
+        0.6395,
+        0.5117
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 34,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "0,85",
+      "bbox_pixel": [
+        1782,
+        1751,
+        1864,
+        1795
+      ],
+      "bbox_normalized": [
+        0.7182,
+        0.499,
+        0.7513,
+        0.5117
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 35,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "9,35",
+      "bbox_pixel": [
+        2176,
+        1751,
+        2258,
+        1795
+      ],
+      "bbox_normalized": [
+        0.877,
+        0.499,
+        0.9101,
+        0.5117
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "$",
+      "bbox_pixel": [
+        1456,
+        1840,
+        1504,
+        1888
+      ],
+      "bbox_normalized": [
+        0.587,
+        0.5244,
+        0.6063,
+        0.5381
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "8,50",
+      "bbox_pixel": [
+        1494,
+        1840,
+        1587,
+        1884
+      ],
+      "bbox_normalized": [
+        0.6022,
+        0.5244,
+        0.6395,
+        0.5371
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 37,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "$0,85",
+      "bbox_pixel": [
+        1730,
+        1836,
+        1867,
+        1891
+      ],
+      "bbox_normalized": [
+        0.6975,
+        0.5234,
+        0.7527,
+        0.5391
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "invoice_0003.jpg",
+      "page_number": 1,
+      "block_number": 38,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "$9,35",
+      "bbox_pixel": [
+        2128,
+        1836,
+        2261,
+        1891
+      ],
+      "bbox_normalized": [
+        0.8576,
+        0.5234,
+        0.9115,
+        0.5391
+      ],
+      "confidence": 1.0
+    }
+  ]
+}

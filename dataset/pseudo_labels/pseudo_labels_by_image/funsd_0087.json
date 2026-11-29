@@ -1,0 +1,3670 @@
+{
+  "image": "funsd_0087.png",
+  "image_width": 784,
+  "image_height": 1000,
+  "source_dataset": "FUNSD",
+  "ocr_engine": "docTR",
+  "doctr_version": "1.2.0",
+  "det_arch": "db_resnet50",
+  "reco_arch": "crnn_vgg16_bn",
+  "pretrained": true,
+  "is_preliminary_pseudo_label": true,
+  "annotation_status": "pseudo_label",
+  "word_count": 174,
+  "words": [
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 1,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Date:",
+      "bbox_pixel": [
+        461,
+        24,
+        509,
+        39
+      ],
+      "bbox_normalized": [
+        0.5884,
+        0.0244,
+        0.6495,
+        0.0391
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 2,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "7/16/68",
+      "bbox_pixel": [
+        602,
+        24,
+        669,
+        43
+      ],
+      "bbox_normalized": [
+        0.7678,
+        0.0244,
+        0.8538,
+        0.043
+      ],
+      "confidence": 0.9995
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 3,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Sample",
+      "bbox_pixel": [
+        265,
+        47,
+        323,
+        65
+      ],
+      "bbox_normalized": [
+        0.3381,
+        0.0469,
+        0.4116,
+        0.0654
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 3,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "No.",
+      "bbox_pixel": [
+        329,
+        49,
+        360,
+        64
+      ],
+      "bbox_normalized": [
+        0.419,
+        0.0488,
+        0.4589,
+        0.0645
+      ],
+      "confidence": 0.9989
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 3,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "5031",
+      "bbox_pixel": [
+        377,
+        47,
+        422,
+        65
+      ],
+      "bbox_normalized": [
+        0.4813,
+        0.0469,
+        0.5386,
+        0.0654
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 4,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Original",
+      "bbox_pixel": [
+        57,
+        67,
+        136,
+        89
+      ],
+      "bbox_normalized": [
+        0.0728,
+        0.0674,
+        0.1736,
+        0.0889
+      ],
+      "confidence": 0.9642
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 4,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "request",
+      "bbox_pixel": [
+        144,
+        73,
+        210,
+        88
+      ],
+      "bbox_normalized": [
+        0.1836,
+        0.0732,
+        0.2683,
+        0.0879
+      ],
+      "confidence": 0.9982
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 4,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "made",
+      "bbox_pixel": [
+        216,
+        72,
+        257,
+        87
+      ],
+      "bbox_normalized": [
+        0.2758,
+        0.0723,
+        0.3281,
+        0.0869
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 4,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "by",
+      "bbox_pixel": [
+        262,
+        72,
+        287,
+        90
+      ],
+      "bbox_normalized": [
+        0.3343,
+        0.0723,
+        0.3655,
+        0.0898
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 5,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Mr.",
+      "bbox_pixel": [
+        332,
+        73,
+        367,
+        89
+      ],
+      "bbox_normalized": [
+        0.424,
+        0.0732,
+        0.4676,
+        0.0889
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 5,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "C.",
+      "bbox_pixel": [
+        368,
+        72,
+        392,
+        89
+      ],
+      "bbox_normalized": [
+        0.4689,
+        0.0723,
+        0.5,
+        0.0889
+      ],
+      "confidence": 0.9626
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 5,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "L.",
+      "bbox_pixel": [
+        396,
+        72,
+        420,
+        90
+      ],
+      "bbox_normalized": [
+        0.505,
+        0.0723,
+        0.5361,
+        0.0898
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 5,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "Tucker,",
+      "bbox_pixel": [
+        424,
+        70,
+        494,
+        92
+      ],
+      "bbox_normalized": [
+        0.5411,
+        0.0703,
+        0.6295,
+        0.0918
+      ],
+      "confidence": 0.9995
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 5,
+      "line_number": 1,
+      "word_number": 5,
+      "text": "Jr.",
+      "bbox_pixel": [
+        498,
+        74,
+        530,
+        91
+      ],
+      "bbox_normalized": [
+        0.6358,
+        0.0742,
+        0.6756,
+        0.0908
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 6,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "on",
+      "bbox_pixel": [
+        573,
+        78,
+        595,
+        91
+      ],
+      "bbox_normalized": [
+        0.7304,
+        0.0781,
+        0.7591,
+        0.0908
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 7,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "7/10/68",
+      "bbox_pixel": [
+        655,
+        72,
+        735,
+        97
+      ],
+      "bbox_normalized": [
+        0.8351,
+        0.0723,
+        0.9372,
+        0.0967
+      ],
+      "confidence": 0.899
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Sample",
+      "bbox_pixel": [
+        57,
+        97,
+        117,
+        114
+      ],
+      "bbox_normalized": [
+        0.0728,
+        0.0967,
+        0.1487,
+        0.1143
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "specifications",
+      "bbox_pixel": [
+        124,
+        98,
+        257,
+        115
+      ],
+      "bbox_normalized": [
+        0.1587,
+        0.0977,
+        0.3281,
+        0.1152
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "written",
+      "bbox_pixel": [
+        263,
+        99,
+        331,
+        113
+      ],
+      "bbox_normalized": [
+        0.3356,
+        0.0986,
+        0.4228,
+        0.1133
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 8,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "by",
+      "bbox_pixel": [
+        337,
+        100,
+        361,
+        117
+      ],
+      "bbox_normalized": [
+        0.4302,
+        0.0996,
+        0.4601,
+        0.1172
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 9,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "John",
+      "bbox_pixel": [
+        424,
+        101,
+        466,
+        116
+      ],
+      "bbox_normalized": [
+        0.5411,
+        0.1006,
+        0.5947,
+        0.1162
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 9,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "H.",
+      "bbox_pixel": [
+        470,
+        100,
+        494,
+        117
+      ],
+      "bbox_normalized": [
+        0.5996,
+        0.0996,
+        0.6295,
+        0.1172
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 9,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "M.",
+      "bbox_pixel": [
+        497,
+        101,
+        521,
+        118
+      ],
+      "bbox_normalized": [
+        0.6345,
+        0.1006,
+        0.6644,
+        0.1182
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 9,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "Bohlken",
+      "bbox_pixel": [
+        527,
+        101,
+        596,
+        118
+      ],
+      "bbox_normalized": [
+        0.6719,
+        0.1006,
+        0.7603,
+        0.1182
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 10,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "BLEND",
+      "bbox_pixel": [
+        54,
+        122,
+        109,
+        140
+      ],
+      "bbox_normalized": [
+        0.069,
+        0.1221,
+        0.1388,
+        0.1396
+      ],
+      "confidence": 0.999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 11,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "CASING",
+      "bbox_pixel": [
+        179,
+        125,
+        240,
+        140
+      ],
+      "bbox_normalized": [
+        0.2285,
+        0.125,
+        0.3057,
+        0.1396
+      ],
+      "confidence": 0.9695
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 12,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "RECASING",
+      "bbox_pixel": [
+        308,
+        125,
+        389,
+        143
+      ],
+      "bbox_normalized": [
+        0.3929,
+        0.125,
+        0.4963,
+        0.1426
+      ],
+      "confidence": 0.9216
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 13,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "FINAL",
+      "bbox_pixel": [
+        450,
+        128,
+        501,
+        143
+      ],
+      "bbox_normalized": [
+        0.5735,
+        0.1279,
+        0.6395,
+        0.1426
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 13,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "FLAVOR",
+      "bbox_pixel": [
+        506,
+        127,
+        568,
+        145
+      ],
+      "bbox_normalized": [
+        0.6457,
+        0.127,
+        0.7242,
+        0.1445
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 14,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "MENTHOL",
+      "bbox_pixel": [
+        637,
+        131,
+        706,
+        146
+      ],
+      "bbox_normalized": [
+        0.8126,
+        0.1309,
+        0.9011,
+        0.1455
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 14,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "FLAVOR",
+      "bbox_pixel": [
+        712,
+        132,
+        773,
+        146
+      ],
+      "bbox_normalized": [
+        0.9086,
+        0.1318,
+        0.9858,
+        0.1465
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 15,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        65,
+        157,
+        98,
+        175
+      ],
+      "bbox_normalized": [
+        0.0827,
+        0.1572,
+        0.1251,
+        0.1748
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 15,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        103,
+        160,
+        141,
+        172
+      ],
+      "bbox_normalized": [
+        0.1313,
+        0.1602,
+        0.1799,
+        0.1719
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 15,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        149,
+        159,
+        225,
+        174
+      ],
+      "bbox_normalized": [
+        0.1898,
+        0.1592,
+        0.287,
+        0.1738
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 15,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "Tobacco",
+      "bbox_pixel": [
+        232,
+        159,
+        299,
+        174
+      ],
+      "bbox_normalized": [
+        0.2957,
+        0.1592,
+        0.3817,
+        0.1738
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 15,
+      "line_number": 1,
+      "word_number": 5,
+      "text": "Blend",
+      "bbox_pixel": [
+        307,
+        161,
+        353,
+        173
+      ],
+      "bbox_normalized": [
+        0.3916,
+        0.1611,
+        0.4502,
+        0.1729
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 16,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Control.",
+      "bbox_pixel": [
+        65,
+        192,
+        136,
+        207
+      ],
+      "bbox_normalized": [
+        0.0827,
+        0.1924,
+        0.1736,
+        0.207
+      ],
+      "confidence": 0.4311
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 16,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "for",
+      "bbox_pixel": [
+        139,
+        192,
+        170,
+        208
+      ],
+      "bbox_normalized": [
+        0.1774,
+        0.1924,
+        0.2172,
+        0.208
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 16,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "Sample",
+      "bbox_pixel": [
+        176,
+        192,
+        234,
+        210
+      ],
+      "bbox_normalized": [
+        0.2247,
+        0.1924,
+        0.2982,
+        0.21
+      ],
+      "confidence": 0.9985
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 16,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "No.",
+      "bbox_pixel": [
+        241,
+        195,
+        269,
+        209
+      ],
+      "bbox_normalized": [
+        0.3069,
+        0.1953,
+        0.3431,
+        0.209
+      ],
+      "confidence": 0.9989
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 16,
+      "line_number": 1,
+      "word_number": 5,
+      "text": "5030",
+      "bbox_pixel": [
+        278,
+        193,
+        318,
+        209
+      ],
+      "bbox_normalized": [
+        0.3543,
+        0.1934,
+        0.4053,
+        0.209
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 17,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Cigarettes:",
+      "bbox_pixel": [
+        54,
+        294,
+        164,
+        314
+      ],
+      "bbox_normalized": [
+        0.069,
+        0.2939,
+        0.2098,
+        0.3145
+      ],
+      "confidence": 0.8312
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 17,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Brand",
+      "bbox_pixel": [
+        75,
+        321,
+        125,
+        336
+      ],
+      "bbox_normalized": [
+        0.0952,
+        0.3213,
+        0.1599,
+        0.3359
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        239,
+        322,
+        270,
+        337
+      ],
+      "bbox_normalized": [
+        0.3044,
+        0.3223,
+        0.3443,
+        0.3369
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        276,
+        322,
+        316,
+        337
+      ],
+      "bbox_normalized": [
+        0.3518,
+        0.3223,
+        0.4028,
+        0.3369
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 18,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        324,
+        325,
+        398,
+        337
+      ],
+      "bbox_normalized": [
+        0.4128,
+        0.3252,
+        0.5075,
+        0.3369
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 19,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Length",
+      "bbox_pixel": [
+        74,
+        338,
+        133,
+        355
+      ],
+      "bbox_normalized": [
+        0.0939,
+        0.3379,
+        0.1699,
+        0.3555
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "85",
+      "bbox_pixel": [
+        239,
+        338,
+        261,
+        354
+      ],
+      "bbox_normalized": [
+        0.3044,
+        0.3379,
+        0.3331,
+        0.3545
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 20,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "mm.",
+      "bbox_pixel": [
+        266,
+        342,
+        295,
+        354
+      ],
+      "bbox_normalized": [
+        0.3393,
+        0.3418,
+        0.3767,
+        0.3535
+      ],
+      "confidence": 0.9935
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 21,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "circumference-",
+      "bbox_pixel": [
+        74,
+        353,
+        209,
+        373
+      ],
+      "bbox_normalized": [
+        0.0939,
+        0.3525,
+        0.2671,
+        0.373
+      ],
+      "confidence": 0.5161
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 22,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "25.3",
+      "bbox_pixel": [
+        240,
+        354,
+        279,
+        370
+      ],
+      "bbox_normalized": [
+        0.3057,
+        0.3545,
+        0.3555,
+        0.3701
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 22,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "mm.",
+      "bbox_pixel": [
+        284,
+        356,
+        315,
+        371
+      ],
+      "bbox_normalized": [
+        0.3617,
+        0.3564,
+        0.4016,
+        0.3711
+      ],
+      "confidence": 0.9995
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 23,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Paper",
+      "bbox_pixel": [
+        76,
+        374,
+        124,
+        390
+      ],
+      "bbox_normalized": [
+        0.0964,
+        0.374,
+        0.1587,
+        0.3896
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 24,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Ecusta",
+      "bbox_pixel": [
+        239,
+        371,
+        297,
+        386
+      ],
+      "bbox_normalized": [
+        0.3044,
+        0.3711,
+        0.3792,
+        0.3857
+      ],
+      "confidence": 0.9963
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 24,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "556",
+      "bbox_pixel": [
+        304,
+        372,
+        334,
+        387
+      ],
+      "bbox_normalized": [
+        0.3879,
+        0.3721,
+        0.4265,
+        0.3867
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 25,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Firmness",
+      "bbox_pixel": [
+        74,
+        388,
+        154,
+        405
+      ],
+      "bbox_normalized": [
+        0.0939,
+        0.3877,
+        0.1961,
+        0.4053
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 26,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        239,
+        390,
+        269,
+        401
+      ],
+      "bbox_normalized": [
+        0.3044,
+        0.3896,
+        0.3431,
+        0.4014
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 26,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        276,
+        390,
+        315,
+        401
+      ],
+      "bbox_normalized": [
+        0.3518,
+        0.3896,
+        0.4016,
+        0.4014
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 26,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        324,
+        391,
+        400,
+        403
+      ],
+      "bbox_normalized": [
+        0.4128,
+        0.3906,
+        0.51,
+        0.4033
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 26,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "-",
+      "bbox_pixel": [
+        401,
+        397,
+        407,
+        403
+      ],
+      "bbox_normalized": [
+        0.5112,
+        0.3975,
+        0.5187,
+        0.4033
+      ],
+      "confidence": 0.8196
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 27,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Draw",
+      "bbox_pixel": [
+        75,
+        408,
+        116,
+        420
+      ],
+      "bbox_normalized": [
+        0.0952,
+        0.4082,
+        0.1475,
+        0.4199
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 28,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        238,
+        404,
+        270,
+        419
+      ],
+      "bbox_normalized": [
+        0.3032,
+        0.4043,
+        0.3443,
+        0.4189
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 28,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        276,
+        406,
+        315,
+        418
+      ],
+      "bbox_normalized": [
+        0.3518,
+        0.4062,
+        0.4016,
+        0.418
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 28,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        323,
+        407,
+        397,
+        419
+      ],
+      "bbox_normalized": [
+        0.4116,
+        0.4072,
+        0.5062,
+        0.4189
+      ],
+      "confidence": 0.9995
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 29,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Weight",
+      "bbox_pixel": [
+        73,
+        423,
+        133,
+        440
+      ],
+      "bbox_normalized": [
+        0.0927,
+        0.4229,
+        0.1699,
+        0.4404
+      ],
+      "confidence": 0.9983
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 30,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        238,
+        421,
+        270,
+        436
+      ],
+      "bbox_normalized": [
+        0.3032,
+        0.4209,
+        0.3443,
+        0.4355
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 30,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        276,
+        423,
+        314,
+        435
+      ],
+      "bbox_normalized": [
+        0.3518,
+        0.4229,
+        0.4004,
+        0.4346
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 30,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        323,
+        424,
+        397,
+        436
+      ],
+      "bbox_normalized": [
+        0.4116,
+        0.4238,
+        0.5062,
+        0.4355
+      ],
+      "confidence": 0.9983
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 30,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Wrappings:",
+      "bbox_pixel": [
+        416,
+        424,
+        522,
+        448
+      ],
+      "bbox_normalized": [
+        0.5311,
+        0.4238,
+        0.6657,
+        0.4482
+      ],
+      "confidence": 0.9922
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 31,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Tipping",
+      "bbox_pixel": [
+        75,
+        439,
+        142,
+        457
+      ],
+      "bbox_normalized": [
+        0.0952,
+        0.4395,
+        0.1811,
+        0.457
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 31,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Paper",
+      "bbox_pixel": [
+        150,
+        441,
+        199,
+        457
+      ],
+      "bbox_normalized": [
+        0.1911,
+        0.4414,
+        0.2534,
+        0.457
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 31,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "-",
+      "bbox_pixel": [
+        207,
+        446,
+        214,
+        452
+      ],
+      "bbox_normalized": [
+        0.2646,
+        0.4463,
+        0.2733,
+        0.4521
+      ],
+      "confidence": 0.6956
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 31,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Print--",
+      "bbox_pixel": [
+        75,
+        455,
+        136,
+        473
+      ],
+      "bbox_normalized": [
+        0.0952,
+        0.4551,
+        0.1736,
+        0.4727
+      ],
+      "confidence": 0.9454
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 32,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Labels",
+      "bbox_pixel": [
+        439,
+        452,
+        498,
+        467
+      ],
+      "bbox_normalized": [
+        0.5598,
+        0.4521,
+        0.6358,
+        0.4668
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 33,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        237,
+        461,
+        269,
+        476
+      ],
+      "bbox_normalized": [
+        0.3019,
+        0.4609,
+        0.3431,
+        0.4756
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 33,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        275,
+        461,
+        315,
+        476
+      ],
+      "bbox_normalized": [
+        0.3505,
+        0.4609,
+        0.4016,
+        0.4756
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 33,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        323,
+        463,
+        397,
+        475
+      ],
+      "bbox_normalized": [
+        0.4116,
+        0.4629,
+        0.5062,
+        0.4746
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 34,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        551,
+        455,
+        583,
+        470
+      ],
+      "bbox_normalized": [
+        0.703,
+        0.4551,
+        0.7441,
+        0.4697
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 34,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        589,
+        457,
+        627,
+        469
+      ],
+      "bbox_normalized": [
+        0.7516,
+        0.457,
+        0.8002,
+        0.4688
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 34,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        635,
+        455,
+        710,
+        470
+      ],
+      "bbox_normalized": [
+        0.8102,
+        0.4551,
+        0.9061,
+        0.4697
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 35,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "(",
+      "bbox_pixel": [
+        29,
+        472,
+        51,
+        497
+      ],
+      "bbox_normalized": [
+        0.0366,
+        0.4717,
+        0.0653,
+        0.4971
+      ],
+      "confidence": 0.9651
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 35,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Filter",
+      "bbox_pixel": [
+        74,
+        474,
+        132,
+        488
+      ],
+      "bbox_normalized": [
+        0.0939,
+        0.4736,
+        0.1687,
+        0.4883
+      ],
+      "confidence": 0.9997
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 35,
+      "line_number": 2,
+      "word_number": 2,
+      "text": "Length--",
+      "bbox_pixel": [
+        138,
+        474,
+        218,
+        492
+      ],
+      "bbox_normalized": [
+        0.1761,
+        0.4736,
+        0.2783,
+        0.4922
+      ],
+      "confidence": 0.979
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Closures--",
+      "bbox_pixel": [
+        438,
+        469,
+        529,
+        486
+      ],
+      "bbox_normalized": [
+        0.5585,
+        0.4688,
+        0.6744,
+        0.4863
+      ],
+      "confidence": 0.8557
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Standard",
+      "bbox_pixel": [
+        552,
+        472,
+        628,
+        486
+      ],
+      "bbox_normalized": [
+        0.7043,
+        0.4717,
+        0.8014,
+        0.4863
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 2,
+      "word_number": 2,
+      "text": "Blue",
+      "bbox_pixel": [
+        635,
+        472,
+        674,
+        487
+      ],
+      "bbox_normalized": [
+        0.8102,
+        0.4717,
+        0.86,
+        0.4873
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 3,
+      "word_number": 1,
+      "text": "Tear",
+      "bbox_pixel": [
+        439,
+        487,
+        479,
+        502
+      ],
+      "bbox_normalized": [
+        0.5598,
+        0.4873,
+        0.6109,
+        0.502
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 3,
+      "word_number": 2,
+      "text": "Tape--",
+      "bbox_pixel": [
+        485,
+        487,
+        540,
+        506
+      ],
+      "bbox_normalized": [
+        0.6183,
+        0.4873,
+        0.6893,
+        0.5059
+      ],
+      "confidence": 0.9142
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 3,
+      "word_number": 3,
+      "text": "Gold",
+      "bbox_pixel": [
+        551,
+        488,
+        592,
+        503
+      ],
+      "bbox_normalized": [
+        0.703,
+        0.4883,
+        0.7554,
+        0.5029
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 36,
+      "line_number": 4,
+      "word_number": 1,
+      "text": "Cartons",
+      "bbox_pixel": [
+        439,
+        505,
+        507,
+        520
+      ],
+      "bbox_normalized": [
+        0.5598,
+        0.5049,
+        0.647,
+        0.5195
+      ],
+      "confidence": 0.9832
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 37,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "OLD",
+      "bbox_pixel": [
+        551,
+        506,
+        583,
+        521
+      ],
+      "bbox_normalized": [
+        0.703,
+        0.5059,
+        0.7441,
+        0.5205
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 37,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "GOLD",
+      "bbox_pixel": [
+        589,
+        508,
+        627,
+        520
+      ],
+      "bbox_normalized": [
+        0.7516,
+        0.5078,
+        0.8002,
+        0.5195
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 37,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "STRAIGHT",
+      "bbox_pixel": [
+        635,
+        507,
+        711,
+        521
+      ],
+      "bbox_normalized": [
+        0.8102,
+        0.5068,
+        0.9073,
+        0.5215
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 38,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Requirements:",
+      "bbox_pixel": [
+        52,
+        514,
+        182,
+        535
+      ],
+      "bbox_normalized": [
+        0.0665,
+        0.5137,
+        0.2322,
+        0.5352
+      ],
+      "confidence": 0.9578
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 39,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Markings",
+      "bbox_pixel": [
+        437,
+        521,
+        518,
+        539
+      ],
+      "bbox_normalized": [
+        0.5573,
+        0.5205,
+        0.6607,
+        0.5391
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 39,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "-",
+      "bbox_pixel": [
+        510,
+        523,
+        530,
+        536
+      ],
+      "bbox_normalized": [
+        0.6507,
+        0.5234,
+        0.6756,
+        0.5361
+      ],
+      "confidence": 0.9941
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 39,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Sample",
+      "bbox_pixel": [
+        551,
+        521,
+        609,
+        539
+      ],
+      "bbox_normalized": [
+        0.703,
+        0.5215,
+        0.7765,
+        0.5391
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 39,
+      "line_number": 2,
+      "word_number": 2,
+      "text": "number",
+      "bbox_pixel": [
+        616,
+        522,
+        674,
+        537
+      ],
+      "bbox_normalized": [
+        0.7852,
+        0.5225,
+        0.86,
+        0.5371
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 39,
+      "line_number": 2,
+      "word_number": 3,
+      "text": "on",
+      "bbox_pixel": [
+        680,
+        524,
+        702,
+        537
+      ],
+      "bbox_normalized": [
+        0.8675,
+        0.5244,
+        0.8949,
+        0.5371
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 39,
+      "line_number": 2,
+      "word_number": 4,
+      "text": "each",
+      "bbox_pixel": [
+        708,
+        523,
+        748,
+        538
+      ],
+      "bbox_normalized": [
+        0.9036,
+        0.5234,
+        0.9546,
+        0.5381
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 40,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Laboratory",
+      "bbox_pixel": [
+        72,
+        540,
+        172,
+        561
+      ],
+      "bbox_normalized": [
+        0.0914,
+        0.54,
+        0.2197,
+        0.5605
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 41,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "One",
+      "bbox_pixel": [
+        237,
+        545,
+        268,
+        560
+      ],
+      "bbox_normalized": [
+        0.3019,
+        0.5449,
+        0.3418,
+        0.5596
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 41,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Tray",
+      "bbox_pixel": [
+        274,
+        546,
+        314,
+        562
+      ],
+      "bbox_normalized": [
+        0.3493,
+        0.5459,
+        0.4004,
+        0.5615
+      ],
+      "confidence": 0.9974
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 42,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "pack",
+      "bbox_pixel": [
+        549,
+        537,
+        592,
+        556
+      ],
+      "bbox_normalized": [
+        0.7005,
+        0.5371,
+        0.7554,
+        0.5557
+      ],
+      "confidence": 0.9996
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 42,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "and",
+      "bbox_pixel": [
+        598,
+        538,
+        628,
+        553
+      ],
+      "bbox_normalized": [
+        0.7628,
+        0.5381,
+        0.8014,
+        0.5527
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 42,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "carton",
+      "bbox_pixel": [
+        634,
+        539,
+        692,
+        554
+      ],
+      "bbox_normalized": [
+        0.8089,
+        0.5391,
+        0.8824,
+        0.5537
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 43,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Others",
+      "bbox_pixel": [
+        73,
+        558,
+        133,
+        575
+      ],
+      "bbox_normalized": [
+        0.0927,
+        0.5576,
+        0.1699,
+        0.5752
+      ],
+      "confidence": 0.9363
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 44,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Laboratory",
+      "bbox_pixel": [
+        52,
+        592,
+        152,
+        609
+      ],
+      "bbox_normalized": [
+        0.0665,
+        0.5918,
+        0.1936,
+        0.6094
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 44,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Analysis:",
+      "bbox_pixel": [
+        156,
+        593,
+        246,
+        611
+      ],
+      "bbox_normalized": [
+        0.1986,
+        0.5928,
+        0.3144,
+        0.6113
+      ],
+      "confidence": 0.9993
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 45,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "9/6-4",
+      "bbox_pixel": [
+        287,
+        561,
+        374,
+        614
+      ],
+      "bbox_normalized": [
+        0.3655,
+        0.5605,
+        0.4776,
+        0.6143
+      ],
+      "confidence": 0.3744
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 45,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "7-1648,",
+      "bbox_pixel": [
+        367,
+        574,
+        449,
+        611
+      ],
+      "bbox_normalized": [
+        0.4676,
+        0.5742,
+        0.5722,
+        0.6113
+      ],
+      "confidence": 0.3093
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 45,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "-",
+      "bbox_pixel": [
+        332,
+        593,
+        361,
+        615
+      ],
+      "bbox_normalized": [
+        0.424,
+        0.5928,
+        0.4601,
+        0.6152
+      ],
+      "confidence": 0.7921
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "7.11-68",
+      "bbox_pixel": [
+        641,
+        584,
+        714,
+        613
+      ],
+      "bbox_normalized": [
+        0.8176,
+        0.584,
+        0.9111,
+        0.6133
+      ],
+      "confidence": 0.6933
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Tars",
+      "bbox_pixel": [
+        73,
+        618,
+        114,
+        633
+      ],
+      "bbox_normalized": [
+        0.0927,
+        0.6182,
+        0.145,
+        0.6328
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 2,
+      "text": "and",
+      "bbox_pixel": [
+        120,
+        618,
+        151,
+        633
+      ],
+      "bbox_normalized": [
+        0.1525,
+        0.6182,
+        0.1923,
+        0.6328
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 3,
+      "text": "Nicotine,",
+      "bbox_pixel": [
+        156,
+        617,
+        243,
+        636
+      ],
+      "bbox_normalized": [
+        0.1986,
+        0.6172,
+        0.3094,
+        0.6357
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 4,
+      "text": "Taste",
+      "bbox_pixel": [
+        250,
+        620,
+        299,
+        635
+      ],
+      "bbox_normalized": [
+        0.3194,
+        0.6201,
+        0.3817,
+        0.6348
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 5,
+      "text": "Panel,",
+      "bbox_pixel": [
+        306,
+        619,
+        363,
+        638
+      ],
+      "bbox_normalized": [
+        0.3904,
+        0.6191,
+        0.4626,
+        0.6377
+      ],
+      "confidence": 0.999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 6,
+      "text": "Burning",
+      "bbox_pixel": [
+        371,
+        621,
+        440,
+        640
+      ],
+      "bbox_normalized": [
+        0.4738,
+        0.6211,
+        0.561,
+        0.6396
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 7,
+      "text": "Time,",
+      "bbox_pixel": [
+        445,
+        620,
+        498,
+        642
+      ],
+      "bbox_normalized": [
+        0.5673,
+        0.6201,
+        0.6358,
+        0.6416
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 8,
+      "text": "Gas",
+      "bbox_pixel": [
+        504,
+        625,
+        536,
+        641
+      ],
+      "bbox_normalized": [
+        0.6432,
+        0.625,
+        0.6831,
+        0.6406
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 9,
+      "text": "Phase",
+      "bbox_pixel": [
+        543,
+        626,
+        589,
+        638
+      ],
+      "bbox_normalized": [
+        0.6931,
+        0.626,
+        0.7516,
+        0.6377
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 2,
+      "word_number": 10,
+      "text": "Analysis,",
+      "bbox_pixel": [
+        595,
+        623,
+        684,
+        645
+      ],
+      "bbox_normalized": [
+        0.7591,
+        0.623,
+        0.8724,
+        0.6445
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 3,
+      "word_number": 1,
+      "text": "Benzo",
+      "bbox_pixel": [
+        79,
+        635,
+        129,
+        649
+      ],
+      "bbox_normalized": [
+        0.1014,
+        0.6348,
+        0.1649,
+        0.6494
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 3,
+      "word_number": 2,
+      "text": "(A)",
+      "bbox_pixel": [
+        139,
+        635,
+        163,
+        651
+      ],
+      "bbox_normalized": [
+        0.1774,
+        0.6348,
+        0.2085,
+        0.6514
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 3,
+      "word_number": 3,
+      "text": "Pyrene",
+      "bbox_pixel": [
+        172,
+        636,
+        231,
+        653
+      ],
+      "bbox_normalized": [
+        0.2197,
+        0.6357,
+        0.2945,
+        0.6533
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 46,
+      "line_number": 3,
+      "word_number": 4,
+      "text": "Analyses",
+      "bbox_pixel": [
+        236,
+        636,
+        313,
+        653
+      ],
+      "bbox_normalized": [
+        0.3007,
+        0.6357,
+        0.3991,
+        0.6533
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 47,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "7-16-CF-",
+      "bbox_pixel": [
+        345,
+        636,
+        428,
+        657
+      ],
+      "bbox_normalized": [
+        0.4402,
+        0.6357,
+        0.5461,
+        0.6572
+      ],
+      "confidence": 0.5724
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 47,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "e.L",
+      "bbox_pixel": [
+        429,
+        638,
+        466,
+        657
+      ],
+      "bbox_normalized": [
+        0.5473,
+        0.6377,
+        0.5947,
+        0.6572
+      ],
+      "confidence": 0.8249
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 47,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "Assifed",
+      "bbox_pixel": [
+        466,
+        636,
+        537,
+        657
+      ],
+      "bbox_normalized": [
+        0.5947,
+        0.6357,
+        0.6844,
+        0.6572
+      ],
+      "confidence": 0.8899
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 48,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Responsibility:",
+      "bbox_pixel": [
+        50,
+        650,
+        198,
+        672
+      ],
+      "bbox_normalized": [
+        0.064,
+        0.6504,
+        0.2521,
+        0.6719
+      ],
+      "confidence": 0.9717
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 48,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Tobacco",
+      "bbox_pixel": [
+        73,
+        677,
+        140,
+        691
+      ],
+      "bbox_normalized": [
+        0.0927,
+        0.6768,
+        0.1786,
+        0.6914
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 48,
+      "line_number": 2,
+      "word_number": 2,
+      "text": "Blend",
+      "bbox_pixel": [
+        147,
+        678,
+        197,
+        692
+      ],
+      "bbox_normalized": [
+        0.1874,
+        0.6777,
+        0.2509,
+        0.6924
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 49,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Manufacturing",
+      "bbox_pixel": [
+        263,
+        679,
+        385,
+        693
+      ],
+      "bbox_normalized": [
+        0.3356,
+        0.6787,
+        0.4913,
+        0.6934
+      ],
+      "confidence": 0.3213
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 49,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "-",
+      "bbox_pixel": [
+        393,
+        682,
+        405,
+        690
+      ],
+      "bbox_normalized": [
+        0.5012,
+        0.6816,
+        0.5162,
+        0.6904
+      ],
+      "confidence": 0.8479
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 49,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "A.",
+      "bbox_pixel": [
+        410,
+        678,
+        433,
+        694
+      ],
+      "bbox_normalized": [
+        0.5224,
+        0.6777,
+        0.5523,
+        0.6943
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 49,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "Kraus",
+      "bbox_pixel": [
+        440,
+        681,
+        487,
+        692
+      ],
+      "bbox_normalized": [
+        0.561,
+        0.6807,
+        0.6208,
+        0.6924
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 50,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Filter",
+      "bbox_pixel": [
+        73,
+        692,
+        130,
+        707
+      ],
+      "bbox_normalized": [
+        0.0927,
+        0.6924,
+        0.1662,
+        0.707
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 50,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Production-",
+      "bbox_pixel": [
+        138,
+        694,
+        242,
+        709
+      ],
+      "bbox_normalized": [
+        0.1761,
+        0.6943,
+        0.3082,
+        0.709
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 50,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Making",
+      "bbox_pixel": [
+        71,
+        709,
+        131,
+        727
+      ],
+      "bbox_normalized": [
+        0.0902,
+        0.709,
+        0.1674,
+        0.7266
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 50,
+      "line_number": 2,
+      "word_number": 2,
+      "text": "&",
+      "bbox_pixel": [
+        137,
+        711,
+        152,
+        726
+      ],
+      "bbox_normalized": [
+        0.1749,
+        0.7109,
+        0.1936,
+        0.7256
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 50,
+      "line_number": 2,
+      "word_number": 3,
+      "text": "Packing",
+      "bbox_pixel": [
+        157,
+        710,
+        224,
+        728
+      ],
+      "bbox_normalized": [
+        0.1998,
+        0.71,
+        0.2858,
+        0.7275
+      ],
+      "confidence": 0.9836
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 51,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Product",
+      "bbox_pixel": [
+        266,
+        711,
+        330,
+        723
+      ],
+      "bbox_normalized": [
+        0.3393,
+        0.7109,
+        0.4203,
+        0.7227
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 51,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "Development",
+      "bbox_pixel": [
+        336,
+        710,
+        441,
+        728
+      ],
+      "bbox_normalized": [
+        0.429,
+        0.71,
+        0.5623,
+        0.7275
+      ],
+      "confidence": 0.9998
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 51,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "-",
+      "bbox_pixel": [
+        450,
+        717,
+        458,
+        727
+      ],
+      "bbox_normalized": [
+        0.5735,
+        0.7168,
+        0.5847,
+        0.7266
+      ],
+      "confidence": 0.9331
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 51,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "John",
+      "bbox_pixel": [
+        466,
+        711,
+        505,
+        726
+      ],
+      "bbox_normalized": [
+        0.5947,
+        0.7109,
+        0.6445,
+        0.7256
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 51,
+      "line_number": 1,
+      "word_number": 5,
+      "text": "H.",
+      "bbox_pixel": [
+        512,
+        712,
+        532,
+        726
+      ],
+      "bbox_normalized": [
+        0.6532,
+        0.7119,
+        0.6781,
+        0.7256
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 51,
+      "line_number": 1,
+      "word_number": 6,
+      "text": "M.",
+      "bbox_pixel": [
+        539,
+        712,
+        561,
+        727
+      ],
+      "bbox_normalized": [
+        0.6881,
+        0.7119,
+        0.7155,
+        0.7266
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 51,
+      "line_number": 1,
+      "word_number": 7,
+      "text": "Bohlken",
+      "bbox_pixel": [
+        569,
+        712,
+        635,
+        727
+      ],
+      "bbox_normalized": [
+        0.7255,
+        0.7119,
+        0.8102,
+        0.7266
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 52,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Shipping",
+      "bbox_pixel": [
+        73,
+        726,
+        150,
+        744
+      ],
+      "bbox_normalized": [
+        0.0927,
+        0.7256,
+        0.1911,
+        0.7441
+      ],
+      "confidence": 0.9981
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Reports:",
+      "bbox_pixel": [
+        49,
+        759,
+        134,
+        780
+      ],
+      "bbox_normalized": [
+        0.0628,
+        0.7588,
+        0.1712,
+        0.7803
+      ],
+      "confidence": 0.9989
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 1,
+      "text": "Written",
+      "bbox_pixel": [
+        71,
+        786,
+        139,
+        801
+      ],
+      "bbox_normalized": [
+        0.0902,
+        0.7861,
+        0.1774,
+        0.8008
+      ],
+      "confidence": 0.999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 2,
+      "text": "by",
+      "bbox_pixel": [
+        145,
+        787,
+        168,
+        804
+      ],
+      "bbox_normalized": [
+        0.1849,
+        0.7871,
+        0.2148,
+        0.8037
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 3,
+      "text": "-",
+      "bbox_pixel": [
+        176,
+        792,
+        184,
+        798
+      ],
+      "bbox_normalized": [
+        0.2247,
+        0.792,
+        0.2347,
+        0.7979
+      ],
+      "confidence": 0.6745
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 4,
+      "text": "-",
+      "bbox_pixel": [
+        188,
+        792,
+        194,
+        798
+      ],
+      "bbox_normalized": [
+        0.2397,
+        0.792,
+        0.2471,
+        0.7979
+      ],
+      "confidence": 0.9867
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 5,
+      "text": "John",
+      "bbox_pixel": [
+        198,
+        786,
+        239,
+        802
+      ],
+      "bbox_normalized": [
+        0.2521,
+        0.7861,
+        0.3044,
+        0.8018
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 6,
+      "text": "H.",
+      "bbox_pixel": [
+        244,
+        788,
+        265,
+        803
+      ],
+      "bbox_normalized": [
+        0.3107,
+        0.7881,
+        0.3381,
+        0.8027
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 7,
+      "text": "M.",
+      "bbox_pixel": [
+        270,
+        787,
+        293,
+        803
+      ],
+      "bbox_normalized": [
+        0.3443,
+        0.7871,
+        0.3742,
+        0.8027
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 2,
+      "word_number": 8,
+      "text": "Bohlken",
+      "bbox_pixel": [
+        300,
+        788,
+        367,
+        803
+      ],
+      "bbox_normalized": [
+        0.3829,
+        0.7881,
+        0.4676,
+        0.8027
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 1,
+      "text": "Original",
+      "bbox_pixel": [
+        71,
+        803,
+        149,
+        820
+      ],
+      "bbox_normalized": [
+        0.0902,
+        0.8027,
+        0.1898,
+        0.8203
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 2,
+      "text": "to",
+      "bbox_pixel": [
+        155,
+        803,
+        177,
+        819
+      ],
+      "bbox_normalized": [
+        0.1973,
+        0.8027,
+        0.226,
+        0.8193
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 3,
+      "text": "-",
+      "bbox_pixel": [
+        184,
+        807,
+        197,
+        815
+      ],
+      "bbox_normalized": [
+        0.2347,
+        0.8066,
+        0.2509,
+        0.8154
+      ],
+      "confidence": 0.7984
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 4,
+      "text": "Mr.",
+      "bbox_pixel": [
+        191,
+        801,
+        229,
+        819
+      ],
+      "bbox_normalized": [
+        0.2434,
+        0.8008,
+        0.292,
+        0.8193
+      ],
+      "confidence": 0.9997
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 5,
+      "text": "C.",
+      "bbox_pixel": [
+        235,
+        804,
+        256,
+        818
+      ],
+      "bbox_normalized": [
+        0.2995,
+        0.8037,
+        0.3269,
+        0.8184
+      ],
+      "confidence": 0.9994
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 6,
+      "text": "L.",
+      "bbox_pixel": [
+        262,
+        804,
+        284,
+        818
+      ],
+      "bbox_normalized": [
+        0.3343,
+        0.8037,
+        0.3617,
+        0.8184
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 7,
+      "text": "Tucker,",
+      "bbox_pixel": [
+        289,
+        803,
+        355,
+        820
+      ],
+      "bbox_normalized": [
+        0.3692,
+        0.8027,
+        0.4527,
+        0.8203
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 3,
+      "word_number": 8,
+      "text": "Jr.",
+      "bbox_pixel": [
+        365,
+        806,
+        391,
+        818
+      ],
+      "bbox_normalized": [
+        0.4651,
+        0.8057,
+        0.4988,
+        0.8184
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 4,
+      "word_number": 1,
+      "text": "Copies",
+      "bbox_pixel": [
+        72,
+        818,
+        131,
+        837
+      ],
+      "bbox_normalized": [
+        0.0914,
+        0.8184,
+        0.1674,
+        0.8369
+      ],
+      "confidence": 0.9921
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 53,
+      "line_number": 4,
+      "word_number": 2,
+      "text": "to",
+      "bbox_pixel": [
+        138,
+        820,
+        158,
+        834
+      ],
+      "bbox_normalized": [
+        0.1761,
+        0.8203,
+        0.2011,
+        0.834
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 54,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "Dr.",
+      "bbox_pixel": [
+        197,
+        819,
+        228,
+        834
+      ],
+      "bbox_normalized": [
+        0.2509,
+        0.8193,
+        0.2907,
+        0.834
+      ],
+      "confidence": 1.0
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 54,
+      "line_number": 1,
+      "word_number": 2,
+      "text": "A.",
+      "bbox_pixel": [
+        234,
+        820,
+        255,
+        835
+      ],
+      "bbox_normalized": [
+        0.2982,
+        0.8203,
+        0.3256,
+        0.835
+      ],
+      "confidence": 0.9999
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 54,
+      "line_number": 1,
+      "word_number": 3,
+      "text": "w.",
+      "bbox_pixel": [
+        260,
+        819,
+        284,
+        835
+      ],
+      "bbox_normalized": [
+        0.3318,
+        0.8193,
+        0.3617,
+        0.835
+      ],
+      "confidence": 0.5243
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 54,
+      "line_number": 1,
+      "word_number": 4,
+      "text": "Spears",
+      "bbox_pixel": [
+        289,
+        820,
+        349,
+        838
+      ],
+      "bbox_normalized": [
+        0.3692,
+        0.8203,
+        0.4452,
+        0.8379
+      ],
+      "confidence": 0.9962
+    },
+    {
+      "image_filename": "funsd_0087.png",
+      "page_number": 1,
+      "block_number": 55,
+      "line_number": 1,
+      "word_number": 1,
+      "text": "C",
+      "bbox_pixel": [
+        23,
+        836,
+        40,
+        856
+      ],
+      "bbox_normalized": [
+        0.0292,
+        0.8359,
+        0.0516,
+        0.8564
+      ],
+      "confidence": 0.8347
+    }
+  ]
+}

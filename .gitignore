@@ -1,0 +1,30 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime & large data artifacts (keep folder structure via .gitkeep)
+outputs/*
+!outputs/.gitkeep
+word_crops/*
+!word_crops/.gitkeep
+checkpoints/detection/*
+!checkpoints/detection/.gitkeep
+checkpoints/recognition/*
+!checkpoints/recognition/.gitkeep
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/train/*
+!dataset/train/.gitkeep
+dataset/val/*
+!dataset/val/.gitkeep

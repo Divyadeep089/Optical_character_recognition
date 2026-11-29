@@ -1,0 +1,37 @@
+{
+  "ocr_engine": "docTR",
+  "doctr_version": "1.2.0",
+  "det_arch": "db_resnet50",
+  "reco_arch": "crnn_vgg16_bn",
+  "pretrained": true,
+  "is_preliminary_pseudo_label": true,
+  "total_images_processed": 200,
+  "failed_images_count": 0,
+  "total_recognized_words": 29941,
+  "total_pseudo_labels_generated": 29941,
+  "mean_words_per_document": 149.71,
+  "sources_breakdown": {
+    "FUNSD": 174,
+    "katanaml-org/invoices-donut-data-v1": 26
+  },
+  "confidence_summary": {
+    "global_mean_confidence": 0.9546,
+    "distribution": {
+      "high": {
+        "count": 26920,
+        "percentage": 89.91
+      },
+      "medium": {
+        "count": 1732,
+        "percentage": 5.78
+      },
+      "low": {
+        "count": 1289,
+        "percentage": 4.31
+      }
+    },
+    "questionable_documents_count": 15
+  },
+  "combined_json": "C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\printed_document_ocr_project\\dataset\\pseudo_labels\\pseudo_labels.json",
+  "per_image_dir": "C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\printed_document_ocr_project\\dataset\\pseudo_labels\\pseudo_labels_by_image"
+}
